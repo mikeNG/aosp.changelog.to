@@ -1,0 +1,151 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wdth,wght@6..144,25..151,1..1000&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+<link rel="stylesheet" type="text/css" href="./assets/style.css" >
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+<link rel="icon" href="./assets/favicon.svg" type="image/svg">
+<link rel="shortcut icon" href="./assets/favicon.ico" type="image/x-icon">
+
+<title>android-security-17.0.0_r3 to android-security-17.0.0_r4 AOSP changelog</title>
+
+<script>
+function show(sectionId) {
+	if (document.getElementById(sectionId)) {
+		document.getElementById(sectionId+'-show').style.display = 'none';
+		document.getElementById(sectionId+'-hide').style.display = 'inline';
+		document.getElementById(sectionId).style.display = 'block';
+	}
+}
+
+function hide(sectionId) {
+	if (document.getElementById(sectionId)) {
+		document.getElementById(sectionId+'-show').style.display = 'inline';
+		document.getElementById(sectionId+'-hide').style.display = 'none';
+		document.getElementById(sectionId).style.display = 'none';
+	}
+}
+</script>
+</head>
+<body>
+<nav class="navbar navbar-expand-lg bg-body-tertiary fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="./index.html">AOSP Changelogs</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="mainNavbar">
+      <ul class="navbar-nav me-auto"></ul>
+    </div>
+  </div>
+</nav>
+<div class="container">
+<div class="row">
+    <div class="col-md-12">
+        <h1>android-security-17.0.0_r3 to android-security-17.0.0_r4 AOSP changelog</h1>
+    </div>
+</div>
+
+<div class="row">
+    <div class="col-md-12">
+<p>This only includes the Android Open Source Project changes and does not include any changes
+in any proprietary components included by Google or any hardware manufacturer. The raw log was 
+generated using a modified version of <a href="https://groups.google.com/d/msg/android-building/0DtsHawjs4k/And8o3Dni_UJ">this script</a> written by JBQ and improved by Al Sutton.</p>
+
+<p><strong>Please do not copy this without attribution to this site and JBQ for the original script.</strong></p>
+    </div>
+</div>
+<div class="row">
+    <div class="col-md-12">
+        <div id="changes">
+<p><h2><a href="#" id="platform_build-show" class="showLink" onclick="show('platform_build');return false;">+</a><a href="#" id="platform_build-hide" class="hideLink" onclick="hide('platform_build');return false;">-</a>&nbsp;<a name="platform_build" class="nonLink">Project:</a> <a href="https://android.googlesource.com/platform/build">platform/build</a></h2>
+<div id="platform_build"><a href="https://android.googlesource.com/platform/build/+/189ff9bde8">189ff9bde8</a> :  Version bump to CSV1.260518.019 [core/build_id.mk]
+<a href="https://android.googlesource.com/platform/build/+/f08c13ffa8">f08c13ffa8</a> :  Version bump to CSV1.260518.018 [core/build_id.mk]
+<a href="https://android.googlesource.com/platform/build/+/90d864975c">90d864975c</a> :  Version bump to CSV1.260518.017 [core/build_id.mk]
+</div></p>
+
+<p><h2><a href="#" id="platform_development-show" class="showLink" onclick="show('platform_development');return false;">+</a><a href="#" id="platform_development-hide" class="hideLink" onclick="hide('platform_development');return false;">-</a>&nbsp;<a name="platform_development" class="nonLink">Project:</a> <a href="https://android.googlesource.com/platform/development">platform/development</a></h2>
+<div id="platform_development"><a href="https://android.googlesource.com/platform/development/+/eed77b0cc">eed77b0cc</a> :  RESTRICT AUTOMERGE: Fix integer underflow vulnerability in PduParser
+</div></p>
+
+<p><h2><a href="#" id="platform_frameworks_av-show" class="showLink" onclick="show('platform_frameworks_av');return false;">+</a><a href="#" id="platform_frameworks_av-hide" class="hideLink" onclick="hide('platform_frameworks_av');return false;">-</a>&nbsp;<a name="platform_frameworks_av" class="nonLink">Project:</a> <a href="https://android.googlesource.com/platform/frameworks/av">platform/frameworks/av</a></h2>
+<div id="platform_frameworks_av"><a href="https://android.googlesource.com/platform/frameworks/av/+/0e6c7b4751">0e6c7b4751</a> :  MPEG4Extractor: Fix sample size boundary check in fragmentedRead
+<a href="https://android.googlesource.com/platform/frameworks/av/+/43f77cd6ef">43f77cd6ef</a> :  Fix OOB read in C2SoftApvDec due to mismatched frame dimensions
+</div></p>
+
+<p><h2><a href="#" id="platform_frameworks_base-show" class="showLink" onclick="show('platform_frameworks_base');return false;">+</a><a href="#" id="platform_frameworks_base-hide" class="hideLink" onclick="hide('platform_frameworks_base');return false;">-</a>&nbsp;<a name="platform_frameworks_base" class="nonLink">Project:</a> <a href="https://android.googlesource.com/platform/frameworks/base">platform/frameworks/base</a></h2>
+<div id="platform_frameworks_base"><a href="https://android.googlesource.com/platform/frameworks/base/+/26542ae20df1">26542ae20df1</a> :  Disallow static shared library with different declaring package name
+<a href="https://android.googlesource.com/platform/frameworks/base/+/f27399fcac01">f27399fcac01</a> :  Prevent IWindow binder leakage and enforce caller UIDs
+<a href="https://android.googlesource.com/platform/frameworks/base/+/ceef3ec13a9e">ceef3ec13a9e</a> :  Ensure stale successful face auth cannot bypass SLD
+<a href="https://android.googlesource.com/platform/frameworks/base/+/e6f3e352fd4d">e6f3e352fd4d</a> :  RollbackManager: clamp rollbackLifetimeMillis to max 365 days
+<a href="https://android.googlesource.com/platform/frameworks/base/+/b1e879719e40">b1e879719e40</a> :  Fix RollbackPackageHealthObserver tests for strict fallback gating
+<a href="https://android.googlesource.com/platform/frameworks/base/+/6d96fec65e59">6d96fec65e59</a> :  Fix RollbackManager vulnerability letting INSTALL_PACKAGES holders commit Mainline rollbacks
+</div></p>
+
+<p><h2><a href="#" id="platform_frameworks_native-show" class="showLink" onclick="show('platform_frameworks_native');return false;">+</a><a href="#" id="platform_frameworks_native-hide" class="hideLink" onclick="hide('platform_frameworks_native');return false;">-</a>&nbsp;<a name="platform_frameworks_native" class="nonLink">Project:</a> <a href="https://android.googlesource.com/platform/frameworks/native">platform/frameworks/native</a></h2>
+<div id="platform_frameworks_native"><a href="https://android.googlesource.com/platform/frameworks/native/+/4bfcfae7e7">4bfcfae7e7</a> :  Fix touch occlusion bypass via closed input channels
+</div></p>
+
+<p><h2><a href="#" id="platform_packages_modules_CellBroadcastService-show" class="showLink" onclick="show('platform_packages_modules_CellBroadcastService');return false;">+</a><a href="#" id="platform_packages_modules_CellBroadcastService-hide" class="hideLink" onclick="hide('platform_packages_modules_CellBroadcastService');return false;">-</a>&nbsp;<a name="platform_packages_modules_CellBroadcastService" class="nonLink">Project:</a> <a href="https://android.googlesource.com/platform/packages/modules/CellBroadcastService">platform/packages/modules/CellBroadcastService</a></h2>
+<div id="platform_packages_modules_CellBroadcastService"><a href="https://android.googlesource.com/platform/packages/modules/CellBroadcastService/+/3e6a435">3e6a435</a> :  Fix zero-click silent suppression vulnerability in ETWS Primary messages
+</div></p>
+
+<p><h2><a href="#" id="platform_packages_modules_CrashRecovery-show" class="showLink" onclick="show('platform_packages_modules_CrashRecovery');return false;">+</a><a href="#" id="platform_packages_modules_CrashRecovery-hide" class="hideLink" onclick="hide('platform_packages_modules_CrashRecovery');return false;">-</a>&nbsp;<a name="platform_packages_modules_CrashRecovery" class="nonLink">Project:</a> <a href="https://android.googlesource.com/platform/packages/modules/CrashRecovery">platform/packages/modules/CrashRecovery</a></h2>
+<div id="platform_packages_modules_CrashRecovery"><a href="https://android.googlesource.com/platform/packages/modules/CrashRecovery/+/6dd74bf">6dd74bf</a> :  Fix RollbackManager vulnerability letting INSTALL_PACKAGES holders commit Mainline rollbacks
+</div></p>
+
+<p><h2><a href="#" id="platform_packages_modules_Media-show" class="showLink" onclick="show('platform_packages_modules_Media');return false;">+</a><a href="#" id="platform_packages_modules_Media-hide" class="hideLink" onclick="hide('platform_packages_modules_Media');return false;">-</a>&nbsp;<a name="platform_packages_modules_Media" class="nonLink">Project:</a> <a href="https://android.googlesource.com/platform/packages/modules/Media">platform/packages/modules/Media</a></h2>
+<div id="platform_packages_modules_Media"><a href="https://android.googlesource.com/platform/packages/modules/Media/+/e34c8b0">e34c8b0</a> :  Reland "Block PCC processes from publishing MediaSession2 and token retrieval"
+</div></p>
+
+<p><h2><a href="#" id="platform_packages_modules_Nfc-show" class="showLink" onclick="show('platform_packages_modules_Nfc');return false;">+</a><a href="#" id="platform_packages_modules_Nfc-hide" class="hideLink" onclick="hide('platform_packages_modules_Nfc');return false;">-</a>&nbsp;<a name="platform_packages_modules_Nfc" class="nonLink">Project:</a> <a href="https://android.googlesource.com/platform/packages/modules/Nfc">platform/packages/modules/Nfc</a></h2>
+<div id="platform_packages_modules_Nfc"><a href="https://android.googlesource.com/platform/packages/modules/Nfc/+/36b577bc1">36b577bc1</a> :  Fix Bluetooth pairing consent bypass in NFC handover
+<a href="https://android.googlesource.com/platform/packages/modules/Nfc/+/68cdf1a5f">68cdf1a5f</a> :  Prevent OOB write and OOB read in NFCEE discovery request
+</div></p>
+
+<p><h2><a href="#" id="platform_packages_modules_Wifi-show" class="showLink" onclick="show('platform_packages_modules_Wifi');return false;">+</a><a href="#" id="platform_packages_modules_Wifi-hide" class="hideLink" onclick="hide('platform_packages_modules_Wifi');return false;">-</a>&nbsp;<a name="platform_packages_modules_Wifi" class="nonLink">Project:</a> <a href="https://android.googlesource.com/platform/packages/modules/Wifi">platform/packages/modules/Wifi</a></h2>
+<div id="platform_packages_modules_Wifi"><a href="https://android.googlesource.com/platform/packages/modules/Wifi/+/b392855d6a">b392855d6a</a> :  [wifi] Restrict Wi-Fi Aware multi-peer network access to active NDP UIDs
+</div></p>
+
+<p><h2><a href="#" id="platform_packages_providers_MediaProvider-show" class="showLink" onclick="show('platform_packages_providers_MediaProvider');return false;">+</a><a href="#" id="platform_packages_providers_MediaProvider-hide" class="hideLink" onclick="hide('platform_packages_providers_MediaProvider');return false;">-</a>&nbsp;<a name="platform_packages_providers_MediaProvider" class="nonLink">Project:</a> <a href="https://android.googlesource.com/platform/packages/providers/MediaProvider">platform/packages/providers/MediaProvider</a></h2>
+<div id="platform_packages_providers_MediaProvider"><a href="https://android.googlesource.com/platform/packages/providers/MediaProvider/+/a6ebf1b29">a6ebf1b29</a> :  RESTRICT AUTOMERGE Restrict OEM metadata access in SQL query clauses
+</div></p>
+
+<p><h2><a href="#" id="platform_packages_services_Telephony-show" class="showLink" onclick="show('platform_packages_services_Telephony');return false;">+</a><a href="#" id="platform_packages_services_Telephony-hide" class="hideLink" onclick="hide('platform_packages_services_Telephony');return false;">-</a>&nbsp;<a name="platform_packages_services_Telephony" class="nonLink">Project:</a> <a href="https://android.googlesource.com/platform/packages/services/Telephony">platform/packages/services/Telephony</a></h2>
+<div id="platform_packages_services_Telephony"><a href="https://android.googlesource.com/platform/packages/services/Telephony/+/83b4d7e97">83b4d7e97</a> :  Complete fix for StackOverflowError in SatelliteEntitlementController
+</div></p>
+
+<p><h2><a href="#" id="platform_system_apex-show" class="showLink" onclick="show('platform_system_apex');return false;">+</a><a href="#" id="platform_system_apex-hide" class="hideLink" onclick="hide('platform_system_apex');return false;">-</a>&nbsp;<a name="platform_system_apex" class="nonLink">Project:</a> <a href="https://android.googlesource.com/platform/system/apex">platform/system/apex</a></h2>
+<div id="platform_system_apex"><a href="https://android.googlesource.com/platform/system/apex/+/6150c7d9">6150c7d9</a> :  apexd: Add source existence check before replacing files in RestoreDataDirectory
+</div></p>
+
+<p><h2><a href="#" id="platform_system_gsid-show" class="showLink" onclick="show('platform_system_gsid');return false;">+</a><a href="#" id="platform_system_gsid-hide" class="hideLink" onclick="hide('platform_system_gsid');return false;">-</a>&nbsp;<a name="platform_system_gsid" class="nonLink">Project:</a> <a href="https://android.googlesource.com/platform/system/gsid">platform/system/gsid</a></h2>
+<div id="platform_system_gsid"><a href="https://android.googlesource.com/platform/system/gsid/+/cf213a5">cf213a5</a> :  gsid: Reject multi-component DSU slot names in openInstall and EnableGsi
+<a href="https://android.googlesource.com/platform/system/gsid/+/bad123c">bad123c</a> :  gsid: Check installer is active before closing install
+<a href="https://android.googlesource.com/platform/system/gsid/+/fd02230">fd02230</a> :  gsid: Fix stale-state check and validate slot in enableGsi
+</div></p>
+
+
+        </div>
+    </div>
+</div>
+</div>
+
+<div id="footer">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-6">
+                <p class="text-body-secondary">&copy; Copyright 20[0-9]{2} The LineageOS Project</p>
+            </div>
+        </div>
+    </div>
+</div>
+</body>
+</html>
